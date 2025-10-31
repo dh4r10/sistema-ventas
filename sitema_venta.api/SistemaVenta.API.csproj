@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <OutputType>Exe</OutputType>
+    <NuGetAuditMode>all</NuGetAuditMode>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\sitema_venta.bll\SistemaVenta.BLL.csproj" />
+    <ProjectReference Include="..\sitema_venta.dto\SistemaVenta.DTO.csproj" />
+    <ProjectReference Include="..\sitema_venta.ioc\SistemaVenta.IOC.csproj" />
+  </ItemGroup>
+
+</Project>
